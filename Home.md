@@ -1,0 +1,1 @@
+MyBrowse ist ein einfacher und schneller Webbrowser auf Basis von Python, GTK und WebKit.
